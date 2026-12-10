@@ -1,0 +1,13 @@
+LICENSE
+README.md
+pyproject.toml
+shared/__init__.py
+shared/classifier.py
+shared/classifier_config.py
+shared/functions.py
+shared/pydantic_parameters.py
+shared/run_model.py
+shared.egg-info/PKG-INFO
+shared.egg-info/SOURCES.txt
+shared.egg-info/dependency_links.txt
+shared.egg-info/top_level.txt
